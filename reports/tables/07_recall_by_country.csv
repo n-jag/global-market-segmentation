@@ -1,0 +1,24 @@
+Country,orders,flagged,recall
+Germany,165,104,0.6303
+France,58,31,0.5345
+Spain,33,12,0.3636
+Belgium,22,15,0.6818
+Switzerland,15,6,0.4000
+Sweden,13,8,0.6154
+Italy,12,3,0.2500
+Japan,8,6,0.7500
+Australia,8,0,0.0000
+EIRE,7,1,0.1429
+Norway,7,2,0.2857
+Denmark,6,4,0.6667
+Poland,5,0,0.0000
+Netherlands,5,1,0.2000
+Lithuania,4,2,0.5000
+Brazil,1,1,1.0000
+Cyprus,1,1,1.0000
+Austria,1,1,1.0000
+Greece,1,0,0.0000
+Finland,1,0,0.0000
+Portugal,1,1,1.0000
+USA,1,0,0.0000
+United Arab Emirates,1,1,1.0000

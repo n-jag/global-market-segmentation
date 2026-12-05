@@ -1,0 +1,5 @@
+ensemble,members,pr_auc,pr_auc_sd,roc_auc
+XGBoost + LightGBM + LogReg,"XGBoost, LightGBM, Logistic Regression",0.5190,0.1181,0.8399
+All six models,"XGBoost, LightGBM, Random Forest, Gradient Boosting, HistGradientBoosting, Logistic Regression",0.5155,0.1083,0.8385
+"Boosters + LogReg (XGB, LGBM, HGB, GB, LR)","XGBoost, LightGBM, HistGradientBoosting, Gradient Boosting, Logistic Regression",0.5154,0.1072,0.8392
+XGBoost + LightGBM,"XGBoost, LightGBM",0.5065,0.1147,0.8346

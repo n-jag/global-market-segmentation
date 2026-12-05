@@ -1,0 +1,38 @@
+Country,orders,customers,share_of_ROW_orders
+Germany,453,91,0.2407
+France,404,87,0.2147
+EIRE,277,13,0.1472
+Belgium,97,22,0.0515
+Netherlands,94,9,0.0499
+Spain,78,23,0.0414
+Australia,62,9,0.0329
+Switzerland,55,21,0.0292
+Portugal,52,18,0.0276
+Finland,42,12,0.0223
+Sweden,33,7,0.0175
+Italy,30,12,0.0159
+Norway,28,8,0.0149
+Channel Islands,23,7,0.0122
+Denmark,21,9,0.0112
+Japan,20,8,0.0106
+Unspecified,13,7,0.0069
+Cyprus,12,6,0.0064
+Poland,11,5,0.0058
+Austria,11,6,0.0058
+Israel,10,4,0.0053
+USA,8,4,0.0043
+Iceland,8,1,0.0043
+Hong Kong,6,4,0.0032
+Malta,6,2,0.0032
+Canada,5,4,0.0027
+Lithuania,4,1,0.0021
+Singapore,4,1,0.0021
+European Community,3,1,0.0016
+United Arab Emirates,2,2,0.0011
+Bahrain,2,2,0.0011
+Greece,2,2,0.0011
+Czech Republic,2,1,0.0011
+Brazil,1,1,0.0005
+Lebanon,1,1,0.0005
+RSA,1,1,0.0005
+Saudi Arabia,1,1,0.0005

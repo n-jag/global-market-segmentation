@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,base_rate
+XGBoost,0.7999,0.4135,0.0724
+LightGBM,0.8083,0.4228,0.0724
+Logistic Regression,0.7755,0.3799,0.0724
+Ensemble,0.8058,0.4350,0.0724

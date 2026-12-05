@@ -1,0 +1,7 @@
+model,default_pr_auc,tuned_pr_auc,tuned_sd,tuned_roc_auc,delta
+LightGBM,0.4934,0.5051,0.1154,0.8330,0.0117
+XGBoost,0.4897,0.4958,0.1086,0.8311,0.0061
+Logistic Regression,0.4885,0.4885,0.1115,0.8222,-0.0000
+Random Forest,0.4619,0.4645,0.1116,0.8000,0.0026
+Gradient Boosting,0.4316,0.4358,0.0747,0.8046,0.0042
+HistGradientBoosting,0.4294,0.4263,0.0725,0.8063,-0.0031

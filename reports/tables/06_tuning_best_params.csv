@@ -1,0 +1,6 @@
+model,n_candidates,best_cv_pr_auc_3fold,best_params,search_minutes
+XGBoost,10,0.4868,"{""colsample_bytree"": 0.6062, ""gamma"": 0.3636, ""learning_rate"": 0.0305, ""max_depth"": 6, ""min_child_weight"": 6, ""n_estimators"": 402, ""reg_lambda"": 0.9861, ""subsample"": 0.7165}",19.3084
+LightGBM,10,0.4916,"{""colsample_bytree"": 0.6927, ""learning_rate"": 0.0207, ""min_child_samples"": 11, ""n_estimators"": 489, ""num_leaves"": 35, ""reg_lambda"": 1.0299, ""subsample"": 0.6488}",7.7047
+Random Forest,5,0.4578,"{""max_depth"": 12, ""max_features"": ""log2"", ""min_samples_leaf"": 3, ""n_estimators"": 414}",19.8788
+Gradient Boosting,5,0.4370,"{""learning_rate"": 0.0565, ""max_depth"": 4, ""min_samples_leaf"": 2, ""n_estimators"": 187, ""subsample"": 0.933}",6.0631
+HistGradientBoosting,8,0.4319,"{""l2_regularization"": 0.1256, ""learning_rate"": 0.0502, ""max_iter"": 337, ""max_leaf_nodes"": 23, ""min_samples_leaf"": 24}",3.2831

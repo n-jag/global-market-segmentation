@@ -1,0 +1,9 @@
+model,PCA,pr_auc,roc_auc,balanced_acc
+Logistic Regression,none,0.2545,0.7509,0.6896
+Logistic Regression,95 % variance,0.2505,0.7491,0.6901
+Random Forest,none,0.3018,0.7603,0.5375
+Random Forest,95 % variance,0.2704,0.7485,0.5242
+XGBoost,none,0.3189,0.7696,0.6906
+XGBoost,95 % variance,0.2768,0.7404,0.6651
+LightGBM,none,0.3107,0.7594,0.6579
+LightGBM,95 % variance,0.2699,0.7402,0.6377

@@ -1,0 +1,5 @@
+segment,revenue,n_customers,orders_per_customer,aov,units_per_order,bulk_share,xmas_share,n_orders,members
+Established multi-customer markets,1349871.5000,89.0000,4.8100,3157.8800,279.4500,0.4100,0.0400,428.5000,"Germany, France"
+Mid-size specialist markets,188612.5200,8.0000,2.5000,6576.2200,560.0200,0.6000,0.0100,21.0000,"Switzerland, Japan, Norway, Denmark, Israel"
+Small regular-basket markets,95932.2400,12.0000,2.8900,3383.8300,301.1300,0.3600,0.0500,30.0000,"Spain, Belgium, Portugal, Finland, Channel Islands, Italy, Austria, Cyprus, Poland"
+Concentrated bulk / wholesale markets,1353616.7000,9.0000,8.6700,14116.6200,1234.6000,0.6500,0.0500,78.0000,"Netherlands, EIRE, Australia, Sweden"

@@ -1,0 +1,4 @@
+algorithm,silhouette,davies_bouldin,ARI vs KMeans
+KMeans,0.3169,1.0330,1.0000
+Ward hierarchical,0.2155,1.2737,0.3122
+Gaussian mixture,0.1447,1.8222,0.3931

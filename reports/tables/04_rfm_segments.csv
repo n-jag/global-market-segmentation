@@ -1,0 +1,5 @@
+segment,customers,recency_med,frequency_med,monetary_med,revenue,row_share,revenue_share,customer_share
+"Champions (recent, frequent, high value)",922,10.0000,9.0000,20779.1100,40154134.7900,0.1009,0.6396,0.1954
+Core regulars,1404,74.0000,3.0000,8230.3300,16591290.1000,0.1011,0.2643,0.2976
+Recent low-spend / new customers,972,18.0000,2.0000,2871.9050,3555787.9900,0.0761,0.0566,0.2060
+Lapsed / one-time buyers,1420,205.0000,1.0000,1446.3250,2480091.6600,0.0732,0.0395,0.3010

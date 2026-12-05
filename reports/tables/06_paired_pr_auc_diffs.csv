@@ -1,0 +1,8 @@
+versus,diff,ci_low,ci_high,p_A_better
+XGBoost,0.0336,0.0182,0.0524,1.0000
+LightGBM,0.0122,-0.0049,0.0270,0.9270
+Random Forest,0.0514,0.0133,0.0874,1.0000
+Gradient Boosting,0.0993,0.0543,0.1418,1.0000
+HistGradientBoosting,0.1301,0.0874,0.1745,1.0000
+Logistic Regression,0.0344,0.0047,0.0635,0.9870
+Dummy (prior),0.4636,0.3696,0.5519,1.0000

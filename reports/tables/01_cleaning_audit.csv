@@ -1,0 +1,6 @@
+step,rows_removed,rows_remaining
+raw rows,0,536350
+exact duplicate rows,5200,531150
+"cancellations (TransactionNo starts with 'C', negative quantity)",8548,522602
+missing CustomerNo,1,522601
+non-positive price or quantity,0,522601

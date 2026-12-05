@@ -1,0 +1,9 @@
+{
+  "final_name": "XGBoost + LightGBM + LogReg",
+  "members": [
+    "XGBoost",
+    "LightGBM",
+    "Logistic Regression"
+  ],
+  "threshold": 0.61
+}
